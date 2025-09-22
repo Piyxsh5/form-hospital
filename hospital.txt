@@ -1,0 +1,48 @@
+<html>
+<head>
+<title>USER INFORMATION </title>
+</head>
+<body>
+<form border="10">
+Enter your full name: 
+<br>
+<input type="text" values="text" minlength="2" maxlength="50">
+<br><br>
+Enter your email:
+<br>
+<input type="text" values="text" minlength="2" maxlength="50">
+<br> <br>
+Enter your password:
+<br>
+<input type="password" values="password">
+<br> <br>
+Confirm your password:
+<br>
+<input type="password" values="password">
+<br> <br>
+Enter your gender:
+<br>Male
+<input type="radio" id="male" name="gender" value="Male">
+Female
+<input type="radio" id="male" name="gender" value="Female">
+Others
+<input type="radio" id="male" name="gender" value="Others">
+<br> <br>
+Enter your date of birth:
+<br>
+<input type="date" value="date">
+<br> <br>
+Enter your address:
+<br>
+<textarea rows="5" cols="20" name="description"></textarea>
+<br> <br>
+Upload your photograph:
+<br>
+<input type="file" name="fileupload" accept="image/*">
+<br> <br>
+<input type="submit" values="submit">
+</form>
+</body>
+</html>
+
+
